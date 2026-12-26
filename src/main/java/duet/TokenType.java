@@ -1,0 +1,26 @@
+package duet;
+
+public enum TokenType{
+    //values
+    INTEGER, IDENTIFIER,
+    //keywords
+    VAR,ELSE,IF,WHILE,PRINT,
+
+    //arithmetic
+    PLUS,MINUS,STAR,SLASH,PERCENT,
+
+    //ASSIGNMENT
+    EQUAL,
+
+    //COMPARISON
+    EQUAL_EQUAL, BANG_EQUAL, LESS, GREATER,LESS_EQUAL, GREATER_EQUAL,
+
+    //PUNCUATION
+    LEFT_PAREN, RIGHT_PAREN, LEFT_BRACE, RIGHT_BRACE, SEMICOLON,
+
+    EOF
+
+
+
+
+}
